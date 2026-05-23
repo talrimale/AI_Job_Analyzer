@@ -1,0 +1,6 @@
+playwright
+langchain-core
+langchain-ollama
+langchain-groq
+pydantic
+streamlit
